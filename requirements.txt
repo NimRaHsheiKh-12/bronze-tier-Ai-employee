@@ -1,0 +1,9 @@
+# Gmail Watcher Dependencies
+
+# For IMAP + App Password approach (no external deps needed)
+# Uses Python built-in: imaplib, email, json, logging
+
+# For OAuth2 approach (gmail_watcher_oauth2.py):
+google-auth==2.23.4
+google-auth-oauthlib==1.1.0
+google-api-python-client==2.107.0

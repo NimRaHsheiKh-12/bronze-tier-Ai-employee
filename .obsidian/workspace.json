@@ -1,0 +1,200 @@
+{
+  "main": {
+    "id": "fb829bba4a81bb0b",
+    "type": "split",
+    "children": [
+      {
+        "id": "cfd9bc87c929bff0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c294f12b8de4c59",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "74f9489034625eec",
+    "type": "split",
+    "children": [
+      {
+        "id": "418cc9fad2cffad0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "430a5e921f595124",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f28c55a29f09c95d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4b4fda2baa5b1021",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "059d5bb54e848759",
+    "type": "split",
+    "children": [
+      {
+        "id": "02baa7fb356c28d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b2a1572f789a1c67",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "a7e080afa07c877f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "56f8b96d0b32e074",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4509604e955cb325",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "971201d408f3f230",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "7c294f12b8de4c59",
+  "lastOpenFiles": [
+    "Dashboard.md",
+    "Needs_Action/20260219_034340_last email pkka.md",
+    "Needs_Action/20260219_033041_bht krlia check y last hai.md",
+    "Needs_Action/20260219_033832_last onw pkka.md",
+    "Done/20260219_030101_new mail.md",
+    "Needs_Action/20260219_025802_two atcher.md",
+    "Done/20260219_031624_test new mail.md",
+    "Welcome.md",
+    "WATCHER_SUMMARY.md",
+    "__pycache__/gmail_watcher_uid.cpython-311.pyc",
+    "Capture/20260219_023834_test email two.md",
+    "Capture/20260219_023802_I want to connect.md",
+    "APP_PASSWORD_SETUP.md",
+    "Untitled 1",
+    "Untitled"
+  ]
+}
